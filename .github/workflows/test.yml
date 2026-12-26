@@ -53,7 +53,7 @@ jobs:
 
   swift:
     name: Swift Package (ConversationsKit)
-    runs-on: macos-latest
+    runs-on: xcode-27
     timeout-minutes: 15
 
     steps:
